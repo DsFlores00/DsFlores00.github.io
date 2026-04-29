@@ -1,0 +1,78 @@
+.work-section {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 20px;
+}
+
+/* Contenedor principal de la experiencia */
+.timeline {
+  position: relative;
+  padding: 1rem 0;
+}
+
+/* La tarjeta de cada trabajo */
+.job-card {
+  position: relative;
+  background: white;
+  margin-bottom: 2rem;
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(42, 8, 69, 0.08); /* Sombra con tinte violeta */
+  border-left: 8px solid var(--primary-violet);
+  transition: all 0.3s ease;
+}
+
+.job-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(42, 8, 69, 0.15);
+}
+
+/* Estilos de texto */
+.position-title {
+  color: var(--primary-violet);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.company-name {
+  color: #6b46c1; /* Un violeta intermedio */
+  font-size: 1.1rem;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.meta-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #718096;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #f0e6ff;
+  padding-bottom: 10px;
+}
+
+.date-badge {
+  font-weight: bold;
+  color: var(--primary-violet);
+}
+
+.location-tag {
+  font-style: italic;
+}
+
+/* Sección de logros */
+.accomplishments-container {
+  background: #fdfaff;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px dashed var(--accent-lavender);
+}
+
+.accomplishments-text {
+  font-size: 0.95rem;
+  color: #4a5568;
+  line-height: 1.5;
+  margin: 0;
+}

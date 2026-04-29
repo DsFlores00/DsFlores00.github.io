@@ -1,9 +1,27 @@
-<ul *ngFor="let job of workExperience;">
-  <li>
-    {{ job.startDate }} - {{ job.endDate }} <i>{{job.location}}</i> <br>
-    <b> {{ job.position }} </b> <br>
-    {{ job.company }} <br>
-    Logros: <br>
-    {{ job.accomplishments }} <br>
-  </li>
-</ul>
+<div class="work-section">
+  <h2>Experiencia Laboral</h2>
+  
+  <div class="timeline">
+    <div *ngFor="let job of workExperience" class="job-card">
+      
+      <!-- Título y Empresa -->
+      <h3 class="position-title">{{ job.position }}</h3>
+      <span class="company-name">🏢 {{ job.company }}</span>
+      
+      <!-- Fechas y Ubicación -->
+      <div class="meta-info">
+        <span class="date-badge">📅 {{ job.startDate }} — {{ job.endDate }}</span>
+        <span class="location-tag">📍 {{ job.location }}</span>
+      </div>
+      
+      <!-- Logros -->
+      <div class="accomplishments-container">
+        <p class="accomplishments-text">
+          <strong>Logros clave:</strong><br>
+          {{ job.accomplishments }}
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>

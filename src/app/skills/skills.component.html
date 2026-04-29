@@ -1,5 +1,8 @@
-<ul *ngFor="let item of skills;">
-  <li>
-    <b>{{ item.skill }}</b>
-  </li>
-</ul>
+<section>
+  <h2>Skills</h2>
+  <div *ngFor="let item of skills" class="skill-card">
+    <span><strong>{{ item.skill }}</strong></span>
+    <div class="progress-bar-bg">
+    </div>
+  </div>
+</section>

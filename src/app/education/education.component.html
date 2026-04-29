@@ -1,7 +1,12 @@
-<ul *ngFor="let edu of education;">
-  <li>
-    {{ edu.startDate }} - {{ edu.endDate }} <br>
-    <b> {{ edu.degree }} </b> <br>
-    <i> {{ edu.schoolName }} </i>
-  </li>
-</ul>
+<div class="education-section">
+  <h2>Educación</h2>
+  <div *ngFor="let edu of education" class="edu-card">
+    <div class="header-row">
+      <h3 class="degree-title">{{ edu.degree }}</h3>
+      <span class="date-label">{{ edu.startDate }} - {{ edu.endDate }}</span>
+    </div>
+    <div class="school-name">
+      <span>🏫 {{ edu.schoolName }}</span>
+    </div>
+  </div>
+</div>

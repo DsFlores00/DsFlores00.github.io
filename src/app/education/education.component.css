@@ -1,0 +1,47 @@
+.education-section {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 20px;
+}
+
+.edu-card {
+  background: white;
+  margin-bottom: 1.5rem;
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 6px solid var(--primary-violet); /* El detalle violeta */
+  box-shadow: var(--shadow);
+  transition: transform 0.2s;
+}
+
+.edu-card:hover {
+  transform: translateY(-5px); /* Efecto sutil al pasar el mouse */
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.degree-title {
+  color: var(--primary-violet);
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.date-label {
+  background: #f0e6ff;
+  color: var(--primary-violet);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.school-name {
+  color: #555;
+  font-style: italic;
+}
